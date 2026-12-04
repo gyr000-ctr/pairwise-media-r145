@@ -1,1 +1,43 @@
-from .core import *  # noqa: F401,F403
+"""weatherblend：天气状态机 + 参数插值 + 互斥规则（仅标准库）。"""
+
+from .core import (
+    BadDurationError,
+    BadTickError,
+    BadWeatherError,
+    BadWeatherNameError,
+    DurationError,
+    InvalidDurationError,
+    InvalidStateSpecError,
+    InvalidTickError,
+    InvalidWeatherError,
+    InvalidWeatherNameError,
+    StateSpecError,
+    TickError,
+    UnknownWeatherError,
+    WeatherBlend,
+    WeatherBlendError,
+    WeatherError,
+    WeatherNameError,
+    lerp,
+)
+
+__all__ = [
+    "WeatherBlend",
+    "WeatherBlendError",
+    "WeatherError",
+    "InvalidWeatherNameError",
+    "InvalidWeatherError",
+    "UnknownWeatherError",
+    "WeatherNameError",
+    "BadWeatherNameError",
+    "BadWeatherError",
+    "InvalidDurationError",
+    "DurationError",
+    "BadDurationError",
+    "InvalidTickError",
+    "TickError",
+    "BadTickError",
+    "InvalidStateSpecError",
+    "StateSpecError",
+    "lerp",
+]
